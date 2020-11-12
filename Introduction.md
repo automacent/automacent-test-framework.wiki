@@ -1,3 +1,1 @@
-## Introduction ![Java CI with Maven](https://github.com/sighil/automacent/workflows/Java%20CI%20with%20Maven/badge.svg)
-
 Test automation framework based on TestNG to write test code with a host of helpful utilities and enhanced reporting structure. The framework primarily focuses on UI test case development with Selenium included as a direct dependency. That being said, the framework can also used for writing API tests, database tests and unit tests.
