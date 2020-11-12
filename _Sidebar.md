@@ -1,7 +1,10 @@
 # Table of contents
 * [Home][home]
-* [Executing Tests using maven][etum]
+* Creatign your first project [createfirstproj]
+* [Executing Tests][executetest]
+        * [Executing Tests using maven][executetestmvn]
 
 [home]: https://github.com/sighil/automacent/wiki
-[cyfp]: https://github.com/sighil/automacent/wiki/Creating-your-first-project
-[etum]: https://github.com/sighil/automacent/wiki/Executing-Tests
+[createfirstproj]: https://github.com/sighil/automacent/wiki/Creating-your-first-project
+[executetest]: https://github.com/sighil/automacent/wiki/Executing-Tests
+[executetestmvn]: https://github.com/sighil/automacent/wiki/Executing-Tests-using-maven
