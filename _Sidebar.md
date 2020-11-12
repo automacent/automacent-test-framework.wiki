@@ -1,6 +1,6 @@
 # Table of contents
-* [Introduction][intro]
+* [Home][home]
 * [Creating your first project][cyfp]
 
-[intro]: https://github.com/sighil/automacent/wiki/Introduction
+[home]: https://github.com/sighil/automacent/wiki
 [cyfp]: https://github.com/sighil/automacent/wiki/Creating-your-first-project
