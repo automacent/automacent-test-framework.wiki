@@ -3,8 +3,10 @@
 * [Creating your first project][createfirstproj]
 * [Executing Tests][executetest]
     * [Executing Tests using maven][executetestmvn]
+    * [Executing Tests using java][executetestjava]
 
 [home]: https://github.com/sighil/automacent/wiki
 [createfirstproj]: https://github.com/sighil/automacent/wiki/Creating-your-first-project
 [executetest]: https://github.com/sighil/automacent/wiki/Executing-Tests
 [executetestmvn]: https://github.com/sighil/automacent/wiki/Executing-Tests-using-maven
+[executetestjava]: https://github.com/sighil/automacent/wiki/Executing-Tests-using-Java
