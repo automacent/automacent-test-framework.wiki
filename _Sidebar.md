@@ -1,4 +1,4 @@
-# Table of contents
+## Table of contents
 * [Home][home]
 * [Creating your first project][createfirstproj]
 * [Executing Tests][executetest]
