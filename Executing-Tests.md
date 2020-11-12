@@ -1,0 +1,1 @@
+Tests can be executed in the below ways
