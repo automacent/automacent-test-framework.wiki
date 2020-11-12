@@ -13,4 +13,5 @@ Navigate to the new project directory containing the generated `pom.xml` and run
 mvn clean install
 ```
 After execution results can be found in `target/Reports/html/index.html` within the project base directory
-![image](https://user-images.githubusercontent.com/8430794/98987925-e682b500-254c-11eb-876a-dcb74b6a8583.png)
+
+![image](https://user-images.githubusercontent.com/8430794/98988007-02865680-254d-11eb-86d2-5c61ac829255.png)
