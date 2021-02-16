@@ -5,7 +5,7 @@
 * [Executing Tests][executetest]
     * [Executing Tests using maven][executetestmvn]
     * [Executing Tests using java][executetestjava]
-* [Change log]
+* [Change log] [changelogs]
     * [Version 1.1]
 
 [home]: https://github.com/sighil/automacent/wiki
@@ -13,3 +13,4 @@
 [executetest]: https://github.com/sighil/automacent/wiki/Executing-Tests
 [executetestmvn]: https://github.com/sighil/automacent/wiki/Executing-Tests-using-maven
 [executetestjava]: https://github.com/sighil/automacent/wiki/Executing-Tests-using-Java
+[changelogs]: https://github.com/sighil/automacent/wiki/Change-logs
