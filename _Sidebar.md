@@ -1,7 +1,8 @@
 ### Table of contents
+
 * [Home][home]
 * [Creating your first project][createfirstproj]
-* [Executing Tests]
+* [Executing Tests][executetest]
     * [Executing Tests using maven][executetestmvn]
     * [Executing Tests using java][executetestjava]
 
