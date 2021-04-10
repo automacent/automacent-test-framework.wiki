@@ -5,7 +5,7 @@ mvn archetype:generate \
     -DarchetypeGroupId=com.automacent \
     -DarchetypeArtifactId=automacent-fwk-archetype \
     -DarchetypeVersion=1.2-SNAPSHOT \
-    -DgroupId=<your.group.id> 
+    -DgroupId=<your.group.id> \
     -DartifactId=<your.archetype.id>
 ```
 
