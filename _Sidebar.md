@@ -6,7 +6,6 @@
     * [Executing Tests using maven][executetestmvn]
     * [Executing Tests using java][executetestjava]
 * [Change logs][changelogs]
-    * [Version 1.1][version1.1]
 
 [home]: https://github.com/sighil/automacent/wiki
 [createfirstproj]: https://github.com/sighil/automacent/wiki/Creating-your-first-project
