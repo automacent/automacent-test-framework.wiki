@@ -1,1 +1,1 @@
-* Version 1.1
+* [Versions](https://github.com/automacent/automacent-test-framework/releases)
