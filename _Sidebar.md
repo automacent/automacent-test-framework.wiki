@@ -14,4 +14,3 @@
 [executetestmvn]: https://github.com/sighil/automacent/wiki/Executing-Tests-using-maven
 [executetestjava]: https://github.com/sighil/automacent/wiki/Executing-Tests-using-Java
 [changelogs]: https://github.com/sighil/automacent/wiki/Change-logs
-[version1.1]: https://github.com/sighil/automacent/wiki/Version-1.1
