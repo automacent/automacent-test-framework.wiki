@@ -4,7 +4,7 @@ Creating and running your first project is easy. Use the `automacent-fwk-archety
 mvn archetype:generate \
     -DarchetypeGroupId=com.automacent \
     -DarchetypeArtifactId=automacent-fwk-archetype \
-    -DarchetypeVersion=1.2-SNAPSHOT \
+    -DarchetypeVersion=1.4 \
     -DgroupId=<your.group.id> \
     -DartifactId=<your.archetype.id>
 ```
