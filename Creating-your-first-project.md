@@ -11,7 +11,7 @@ mvn archetype:generate \
 
 Navigate to the new project directory containing the generated `pom.xml` and run the below command
 ```
-mvn clean install
+mvn clean test
 ```
 After execution results can be found in `target/Reports/html/index.html` within the project base directory
 
